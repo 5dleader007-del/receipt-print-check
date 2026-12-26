@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80mm" height="112mm" viewBox="0 0 80 112" role="img" aria-label="Calibration test sheet for a 80 mm roll">
+<title>Calibration / 80 mm</title>
+<rect width="80" height="112" fill="white"/>
+<g transform="translate(4 0)" font-family="Consolas, 'Liberation Mono', monospace" fill="#000">
+<rect x="0" y="4" width="0.6" height="10" fill="#000"/>
+<rect x="71.4" y="4" width="0.6" height="10" fill="#000"/>
+<text x="36" y="8.5" font-size="4.6" text-anchor="middle" font-weight="700">PRINT CHECK</text>
+<text x="36" y="13.2" font-size="2.9" text-anchor="middle" font-weight="400">80 mm / 72 mm ink</text>
+<rect x="0" y="16" width="72" height="0.32" fill="#000"/>
+<text x="1" y="21" font-size="3" text-anchor="start" font-weight="700">L</text>
+<text x="71" y="21" font-size="3" text-anchor="end" font-weight="700">R</text>
+<text x="36" y="21" font-size="3" text-anchor="middle" font-weight="700">EDGE CHECK</text>
+<rect x="0" y="23" width="0.3" height="5" fill="#000"/>
+<rect x="71.7" y="23" width="0.3" height="5" fill="#000"/>
+<rect x="1" y="23" width="0.3" height="4.45" fill="#000"/>
+<rect x="70.7" y="23" width="0.3" height="4.45" fill="#000"/>
+<rect x="2" y="23" width="0.3" height="3.9" fill="#000"/>
+<rect x="69.7" y="23" width="0.3" height="3.9" fill="#000"/>
+<rect x="3" y="23" width="0.3" height="3.3499999999999996" fill="#000"/>
+<rect x="68.7" y="23" width="0.3" height="3.3499999999999996" fill="#000"/>
+<rect x="4" y="23" width="0.3" height="2.8" fill="#000"/>
+<rect x="67.7" y="23" width="0.3" height="2.8" fill="#000"/>
+<rect x="5" y="23" width="0.3" height="2.25" fill="#000"/>
+<rect x="66.7" y="23" width="0.3" height="2.25" fill="#000"/>
+<text x="36" y="27" font-size="2.65" text-anchor="middle" font-weight="400">6 marks per side</text>
+<path d="M0 31H72" fill="none" stroke="#000" stroke-width=".26" stroke-dasharray="1.1 .8"/>
+<text x="36" y="36.5" font-size="3.3" text-anchor="middle" font-weight="700">40 mm RULER</text>
+<rect x="16" y="42" width="40" height="0.22" fill="#000"/>
+<rect x="15.9" y="38" width="0.2" height="4" fill="#000"/>
+<text x="16" y="45.5" font-size="2.4" text-anchor="middle" font-weight="400">0</text>
+<rect x="16.9" y="40.55" width="0.2" height="1.45" fill="#000"/>
+<rect x="17.9" y="40.55" width="0.2" height="1.45" fill="#000"/>
+<rect x="18.9" y="40.55" width="0.2" height="1.45" fill="#000"/>
+<rect x="19.9" y="40.55" width="0.2" height="1.45" fill="#000"/>
+<rect x="20.9" y="39.3" width="0.2" height="2.7" fill="#000"/>
+<rect x="21.9" y="40.55" width="0.2" height="1.45" fill="#000"/>
+<rect x="22.9" y="40.55" width="0.2" height="1.45" fill="#000"/>
+<rect x="23.9" y="40.55" width="0.2" height="1.45" fill="#000"/>
+<rect x="24.9" y="40.55" width="0.2" height="1.45" fill="#000"/>
+<rect x="25.9" y="38" width="0.2" height="4" fill="#000"/>
+<text x="26" y="45.5" font-size="2.4" text-anchor="middle" font-weight="400">10</text>
+<rect x="26.9" y="40.55" width="0.2" height="1.45" fill="#000"/>
+<rect x="27.9" y="40.55" width="0.2" height="1.45" fill="#000"/>
+<rect x="28.9" y="40.55" width="0.2" height="1.45" fill="#000"/>
+<rect x="29.9" y="40.55" width="0.2" height="1.45" fill="#000"/>
+<rect x="30.9" y="39.3" width="0.2" height="2.7" fill="#000"/>
+<rect x="31.9" y="40.55" width="0.2" height="1.45" fill="#000"/>
+<rect x="32.9" y="40.55" width="0.2" height="1.45" fill="#000"/>
+<rect x="33.9" y="40.55" width="0.2" height="1.45" fill="#000"/>
+<rect x="34.9" y="40.55" width="0.2" height="1.45" fill="#000"/>
+<rect x="35.9" y="38" width="0.2" height="4" fill="#000"/>
+<text x="36" y="45.5" font-size="2.4" text-anchor="middle" font-weight="400">20</text>
+<rect x="36.9" y="40.55" width="0.2" height="1.45" fill="#000"/>
+<rect x="37.9" y="40.55" width="0.2" height="1.45" fill="#000"/>
+<rect x="38.9" y="40.55" width="0.2" height="1.45" fill="#000"/>
+<rect x="39.9" y="40.55" width="0.2" height="1.45" fill="#000"/>
+<rect x="40.9" y="39.3" width="0.2" height="2.7" fill="#000"/>
+<rect x="41.9" y="40.55" width="0.2" height="1.45" fill="#000"/>
+<rect x="42.9" y="40.55" width="0.2" height="1.45" fill="#000"/>
+<rect x="43.9" y="40.55" width="0.2" height="1.45" fill="#000"/>
+<rect x="44.9" y="40.55" width="0.2" height="1.45" fill="#000"/>
+<rect x="45.9" y="38" width="0.2" height="4" fill="#000"/>
+<text x="46" y="45.5" font-size="2.4" text-anchor="middle" font-weight="400">30</text>
+<rect x="46.9" y="40.55" width="0.2" height="1.45" fill="#000"/>
+<rect x="47.9" y="40.55" width="0.2" height="1.45" fill="#000"/>
+<rect x="48.9" y="40.55" width="0.2" height="1.45" fill="#000"/>
+<rect x="49.9" y="40.55" width="0.2" height="1.45" fill="#000"/>
+<rect x="50.9" y="39.3" width="0.2" height="2.7" fill="#000"/>
+<rect x="51.9" y="40.55" width="0.2" height="1.45" fill="#000"/>
+<rect x="52.9" y="40.55" width="0.2" height="1.45" fill="#000"/>
+<rect x="53.9" y="40.55" width="0.2" height="1.45" fill="#000"/>
+<rect x="54.9" y="40.55" width="0.2" height="1.45" fill="#000"/>
+<rect x="55.9" y="38" width="0.2" height="4" fill="#000"/>
+<text x="56" y="45.5" font-size="2.4" text-anchor="middle" font-weight="400">40</text>
+<path d="M0 49H72" fill="none" stroke="#000" stroke-width=".26" stroke-dasharray="1.1 .8"/>
+<rect x="1" y="52.5" width="10" height="10" fill="#000"/>
+<rect x="1.35" y="52.85" width="9.3" height="9.3" fill="#fff"/>
+<text x="6" y="58.6" font-size="3.3" text-anchor="middle" font-weight="700">10</text>
+<rect x="15" y="52.5" width="13.62" height="6.4" fill="#bfbfbf"/>
+<text x="22" y="62.4" font-size="2.4" text-anchor="middle" font-weight="400">25</text>
+<rect x="29" y="52.5" width="13.62" height="6.4" fill="#808080"/>
+<text x="36" y="62.4" font-size="2.4" text-anchor="middle" font-weight="400">50</text>
+<rect x="43" y="52.5" width="13.62" height="6.4" fill="#404040"/>
+<text x="50" y="62.4" font-size="2.4" text-anchor="middle" font-weight="400">75</text>
+<rect x="57" y="52.5" width="13.62" height="6.4" fill="#000"/>
+<text x="64" y="62.4" font-size="2.4" text-anchor="middle" font-weight="400">100</text>
+<text x="1" y="67" font-size="2.6" text-anchor="start" font-weight="400">10 mm box</text>
+<text x="71" y="67" font-size="2.6" text-anchor="end" font-weight="400">Tone %</text>
+<path d="M0 70.5H72" fill="none" stroke="#000" stroke-width=".26" stroke-dasharray="1.1 .8"/>
+<text x="36" y="75.2" font-size="3" text-anchor="middle" font-weight="700">48 COLUMNS</text>
+<text x="36" y="80.3" font-size="2.4" text-anchor="middle" font-weight="400" textLength="70" lengthAdjust="spacingAndGlyphs">123456789012345678901234567890123456789012345678</text>
+<text x="36" y="84.6" font-size="2.4" text-anchor="middle" font-weight="400" textLength="70" lengthAdjust="spacingAndGlyphs">MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM</text>
+<rect x="0" y="88" width="72" height="0.32" fill="#000"/>
+<text x="36" y="93" font-size="3" text-anchor="middle" font-weight="700">Aa Bb 01 23 45 67 89</text>
+<text x="36" y="98" font-size="2.4" text-anchor="middle" font-weight="400">Small text / 0123456789</text>
+<path d="M0 102H72" fill="none" stroke="#000" stroke-width=".26" stroke-dasharray="1.1 .8"/>
+<text x="36" y="107" font-size="2.8" text-anchor="middle" font-weight="700">END OF TEST</text>
+</g></svg>
